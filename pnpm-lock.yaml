@@ -19,7 +19,7 @@ importers:
         version: 6.0.3
     optionalDependencies:
       '@deepseek-ai/node-addon-system':
-        specifier: 0.1.2
+        specifier: ^0.1.2
         version: 0.1.2
 
 packages:
